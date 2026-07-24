@@ -62,3 +62,5 @@ add_flang_library(FortranSupport
   MLIRIR
   MLIRSupport
 )
+
+target_compile_definitions(FortranSupport PRIVATE INVISIBLE_LLVM_DUMP)
