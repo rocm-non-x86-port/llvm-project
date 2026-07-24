@@ -100,4 +100,5 @@ add_llvm_component_library(LLVMScalarOpts
   ProfileData
   Support
   TransformUtils
+  TargetParser
   )
