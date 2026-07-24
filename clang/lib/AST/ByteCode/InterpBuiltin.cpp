@@ -4463,6 +4463,7 @@ bool InterpretBuiltin(InterpState &S, CodePtr OpPC, const CallExpr *Call,
     return interp__builtin_nan(S, OpPC, Frame, Call, /*Signaling=*/false);
 
   case Builtin::BI__builtin_nans:
+  case Builtin::BI__builtin_nansq:
   case Builtin::BI__builtin_nansf:
   case Builtin::BI__builtin_nansl:
   case Builtin::BI__builtin_nansf16:

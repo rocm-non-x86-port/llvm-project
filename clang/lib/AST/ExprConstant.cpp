@@ -19858,6 +19858,7 @@ bool FloatExprEvaluator::VisitCallExpr(const CallExpr *E) {
 
   case Builtin::BI__builtin_nans:
   case Builtin::BI__builtin_nansf:
+  case Builtin::BI__builtin_nansq:
   case Builtin::BI__builtin_nansl:
   case Builtin::BI__builtin_nansf16:
   case Builtin::BI__builtin_nansf128:

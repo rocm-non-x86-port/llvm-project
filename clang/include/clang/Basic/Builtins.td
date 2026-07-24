@@ -319,7 +319,7 @@ def NanF16 : Builtin {
 }
 
 def NanF128 : Builtin {
-  let Spellings = ["__builtin_nanf128"];
+  let Spellings = ["__builtin_nanf128", "__builtin_nansq"];
   let Attributes = [FunctionWithBuiltinPrefix, NoThrow, Pure, Constexpr];
   let Prototype = "__float128(char const*)";
 }
